@@ -2,6 +2,13 @@
   .monogram {
     fill: var(--textTitle);
     transition: fill var(--durationL) ease;
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    display: block;
+    margin-top: 24px;
+    margin-left: 12px;
+    margin-bottom: -8px;
   }
 
   .highlight {

@@ -312,3 +312,67 @@
     animation: fade-in var(--durationL) ease var(--durationXL) forwards;
   }
 }
+
+.description {
+  margin-bottom: var(--spaceXL);
+  transition-property: opacity;
+  transition-timing-function: var(--bezierFastoutSlowin);
+  transition-duration: var(--durationXL);
+  transition-delay: var(--delay);
+  opacity: 0;
+
+  @media (--mediaUseMotion) {
+    transition-property: transform, opacity;
+    transform: translate3d(0, var(--space3XL), 0);
+  }
+
+  &[data-status='entering'],
+  &[data-status='entered'] {
+    transform: none;
+    opacity: 1;
+  }
+}
+
+.emailContainer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spaceM);
+  margin-top: var(--spaceXL);
+  padding: var(--spaceXL);
+  background: rgba(var(--rgbAccent), 0.05);
+  border-radius: var(--borderRadius);
+  transition-property: opacity;
+  transition-timing-function: var(--bezierFastoutSlowin);
+  transition-duration: var(--durationXL);
+  transition-delay: var(--delay);
+  opacity: 0;
+
+  @media (--mediaUseMotion) {
+    transition-property: transform, opacity;
+    transform: translate3d(0, var(--space3XL), 0);
+  }
+
+  &[data-status='entering'],
+  &[data-status='entered'] {
+    transform: none;
+    opacity: 1;
+  }
+}
+
+.emailLabel {
+  color: var(--colorTextLight);
+}
+
+.emailLink {
+  color: var(--colorTextTitle);
+  font-size: var(--fontSizeBodyL);
+  font-weight: var(--fontWeightMedium);
+  text-decoration: none;
+  transition: color var(--durationM) ease;
+
+  &:hover,
+  &:focus {
+    color: var(--colorTextAccent);
+  }
+}
+

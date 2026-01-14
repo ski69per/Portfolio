@@ -10,8 +10,12 @@ export const navLinks = [
     pathname: '/#details',
   },
   {
-    label: 'Articles',
-    pathname: '/articles',
+    label: 'Skills',
+    pathname: '/#skills',
+  },
+  {
+    label: 'Resume',
+    pathname: '/resume',
   },
   {
     label: 'Contact',
@@ -21,14 +25,9 @@ export const navLinks = [
 
 export const socialLinks = [
   {
-    label: 'Bluesky',
-    url: `https://bsky.app/profile/${config.bluesky}`,
-    icon: 'bluesky',
-  },
-  {
-    label: 'Figma',
-    url: `https://www.figma.com/${config.figma}`,
-    icon: 'figma',
+    label: 'LinkedIn',
+    url: 'https://www.linkedin.com/in/paarthsanyal',
+    icon: 'linkedin',
   },
   {
     label: 'Github',

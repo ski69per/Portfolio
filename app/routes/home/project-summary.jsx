@@ -99,6 +99,10 @@ export function ProjectSummary({
   }
 
   function renderPreview(visible) {
+    if (!model) {
+      return null;
+    }
+
     return (
       <div className={styles.preview}>
         {model.type === 'laptop' && (

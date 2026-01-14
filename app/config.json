@@ -1,11 +1,11 @@
 {
-  "name": "Hamish Williams",
-  "role": "Designer",
-  "disciplines": ["Developer", "Prototyper", "Animator", "Illustrator", "Modder"],
-  "url": "https://hamishw.com",
-  "bluesky": "hamishw.com",
-  "figma": "@Hamish",
-  "github": "HamishMW",
-  "repo": "https://github.com/HamishMW/portfolio",
-  "ascii": "__  __  __\n\u005C \u005C \u005C \u005C \u005C\u2215\n \u005C \u005C\u2215\u005C \u005C\n  \u005C\u2215  \u005C\u2215\n"
+  "name": "Paarth Sanyal",
+  "role": "Full-Stack Developer",
+  "disciplines": ["Backend Engineer", "Automation", "NLP", "Open Source"],
+  "url": "https://www.linkedin.com/in/paarthsanyal",
+  "bluesky": "",
+  "figma": "",
+  "github": "bigdadongit",
+  "repo": "https://github.com/bigdadongit/portfolio",
+  "ascii": "\n  _     _           _           _                   _ _   \n | |__ (_) __ _  __| | __ _  __| | ___  _ __   __ _(_) |_ \n | '_ \\| |/ _` |/ _` |/ _` |/ _` |/ _ \\| '_ \\ / _` | | __|\n | |_) | | (_| | (_| | (_| | (_| | (_) | | | | (_| | | |_ \n |_.__/|_|\\__, |\\__,_|\\__,_|\\__,_|\\___/|_| |_|\\__, |_|\\__|\n          |___/                                |___/        \n"
 }

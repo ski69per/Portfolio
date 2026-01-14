@@ -8,18 +8,19 @@ and graphic assets behind this site humanstxt.org.
 
 _______________________________________________________________________________
 
-DESIGNER | デザイナー
+DEVELOPER | 開発者
 
-Hamish Williams
-Hand crafted design & web development
+Paarth Sanyal
+Full-stack developer & student at BMSCE
 
-Design tools:
-Figma
-Photoshop
-Blender
+Development tools:
+VS Code
+Python
+JavaScript/React
+Git
 
-twitter.com/hamishmw
-github.com/hamishmw
+github.com/bigdadongit
+linkedin.com/in/paarthsanyal
 
 _______________________________________________________________________________
 
@@ -27,7 +28,10 @@ TECHNOLOGY | テクノロジー
 
 React
 Remix
-Three.js
+Python
+Streamlit
+Node.js
+IPFS
 Framer Motion
 
 _______________________________________________________________________________

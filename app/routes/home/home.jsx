@@ -1,23 +1,27 @@
-import gamestackTexture2Large from '~/assets/gamestack-list-large.jpg';
-import gamestackTexture2Placeholder from '~/assets/gamestack-list-placeholder.jpg';
-import gamestackTexture2 from '~/assets/gamestack-list.jpg';
-import gamestackTextureLarge from '~/assets/gamestack-login-large.jpg';
-import gamestackTexturePlaceholder from '~/assets/gamestack-login-placeholder.jpg';
-import gamestackTexture from '~/assets/gamestack-login.jpg';
-import sliceTextureLarge from '~/assets/slice-app-large.jpg';
-import sliceTexturePlaceholder from '~/assets/slice-app-placeholder.jpg';
-import sliceTexture from '~/assets/slice-app.jpg';
-import sprTextureLarge from '~/assets/spr-lesson-builder-dark-large.jpg';
-import sprTexturePlaceholder from '~/assets/spr-lesson-builder-dark-placeholder.jpg';
-import sprTexture from '~/assets/spr-lesson-builder-dark.jpg';
 import { Footer } from '~/components/footer';
 import { baseMeta } from '~/utils/meta';
 import { Intro } from './intro';
 import { Profile } from './profile';
+import { Skills } from './skills';
 import { ProjectSummary } from './project-summary';
 import { useEffect, useRef, useState } from 'react';
 import config from '~/config.json';
 import styles from './home.module.css';
+
+// CommitCadence images
+import commitcadenceTexture from '~/assets/commitcadence.jpg';
+import commitcadenceTextureLarge from '~/assets/commitcadence-large.jpg';
+import commitcadenceTexturePlaceholder from '~/assets/commitcadence-placeholder.jpg';
+
+// Denote images
+import denoteTexture from '~/assets/denote.jpg';
+import denoteTextureLarge from '~/assets/denote-large.jpg';
+import denoteTexturePlaceholder from '~/assets/denote-placeholder.jpg';
+
+// Sentiment Analyser images
+import sentimentTexture from '~/assets/sentiment.jpg';
+import sentimentTextureLarge from '~/assets/sentiment-large.jpg';
+import sentimentTexturePlaceholder from '~/assets/sentiment-placeholder.jpg';
 
 // Prefetch draco decoader wasm
 export const links = () => {
@@ -41,8 +45,8 @@ export const links = () => {
 
 export const meta = () => {
   return baseMeta({
-    title: 'Designer + Developer',
-    description: `Design portfolio of ${config.name} — a product designer working on web & mobile apps with a focus on motion, experience design, and accessibility.`,
+    title: 'Full-Stack Developer',
+    description: `Portfolio of ${config.name} — a full-stack developer and student at BMSCE working on web apps, NLP projects, and open source contributions with a focus on automation and decentralized systems.`,
   });
 };
 
@@ -54,9 +58,10 @@ export const Home = () => {
   const projectTwo = useRef();
   const projectThree = useRef();
   const details = useRef();
+  const skills = useRef();
 
   useEffect(() => {
-    const sections = [intro, projectOne, projectTwo, projectThree, details];
+    const sections = [intro, projectOne, projectTwo, projectThree, details, skills];
 
     const sectionObserver = new IntersectionObserver(
       (entries, observer) => {
@@ -103,17 +108,17 @@ export const Home = () => {
         sectionRef={projectOne}
         visible={visibleSections.includes(projectOne.current)}
         index={1}
-        title="Designing the future of education"
-        description="Designing a platform to help educators build better online courseware"
-        buttonText="View project"
-        buttonLink="/projects/smart-sparrow"
+        title="CommitCadence - GitHub Contribution Art"
+        description="A tool that lets you design custom patterns on your GitHub contribution calendar using backdated commits and automation"
+        buttonText="View on GitHub"
+        buttonLink="https://github.com/bigdadongit/CommitCadence"
         model={{
           type: 'laptop',
-          alt: 'Smart Sparrow lesson builder',
+          alt: 'CommitCadence project screenshot',
           textures: [
             {
-              srcSet: `${sprTexture} 1280w, ${sprTextureLarge} 2560w`,
-              placeholder: sprTexturePlaceholder,
+              srcSet: `${commitcadenceTexture} 1280w, ${commitcadenceTextureLarge} 2560w`,
+              placeholder: commitcadenceTexturePlaceholder,
             },
           ],
         }}
@@ -124,21 +129,17 @@ export const Home = () => {
         sectionRef={projectTwo}
         visible={visibleSections.includes(projectTwo.current)}
         index={2}
-        title="Video game progress tracking"
-        description="Design and development for a video game tracking app built in React Native"
-        buttonText="View website"
-        buttonLink="https://gamestack.hamishw.com"
+        title="Denote - Decentralized Notes Sharing"
+        description="A peer-to-peer notes sharing app using IPFS and Pinata for decentralized storage with ratings and discovery features"
+        buttonText="View on GitHub"
+        buttonLink="https://github.com/bigdadongit/Denote"
         model={{
           type: 'phone',
-          alt: 'App login screen',
+          alt: 'Denote project screenshot',
           textures: [
             {
-              srcSet: `${gamestackTexture} 375w, ${gamestackTextureLarge} 750w`,
-              placeholder: gamestackTexturePlaceholder,
-            },
-            {
-              srcSet: `${gamestackTexture2} 375w, ${gamestackTexture2Large} 750w`,
-              placeholder: gamestackTexture2Placeholder,
+              srcSet: `${denoteTexture} 375w, ${denoteTextureLarge} 750w`,
+              placeholder: denoteTexturePlaceholder,
             },
           ],
         }}
@@ -148,17 +149,17 @@ export const Home = () => {
         sectionRef={projectThree}
         visible={visibleSections.includes(projectThree.current)}
         index={3}
-        title="Biomedical image collaboration"
-        description="Increasing the amount of collaboration in Slice, an app for biomedical imaging"
-        buttonText="View project"
-        buttonLink="/projects/slice"
+        title="Sentiment Analyser - NLP Web App"
+        description="An NLP-based sentiment analysis web app built with Python and Streamlit for analyzing text sentiment in real-time"
+        buttonText="View on GitHub"
+        buttonLink="https://github.com/bigdadongit/Sentiment-Analyser"
         model={{
           type: 'laptop',
-          alt: 'Annotating a biomedical image in the Slice app',
+          alt: 'Sentiment Analyser project screenshot',
           textures: [
             {
-              srcSet: `${sliceTexture} 800w, ${sliceTextureLarge} 1920w`,
-              placeholder: sliceTexturePlaceholder,
+              srcSet: `${sentimentTexture} 1280w, ${sentimentTextureLarge} 2560w`,
+              placeholder: sentimentTexturePlaceholder,
             },
           ],
         }}
@@ -167,6 +168,11 @@ export const Home = () => {
         sectionRef={details}
         visible={visibleSections.includes(details.current)}
         id="details"
+      />
+      <Skills
+        sectionRef={skills}
+        visible={visibleSections.includes(skills.current)}
+        id="skills"
       />
       <Footer />
     </div>
